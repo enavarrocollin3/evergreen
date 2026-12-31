@@ -38,6 +38,18 @@ Facts are taken from the houses' Wikipedia articles. **Prices and availability a
 
 Images were resized and cropped for the layout; no other changes were made. CC BY and CC BY-SA files keep their licence and require the credit above to stay with them.
 
+## Map
+
+The two maps (the band on the home page and the modal behind "Open the map") are drawn from Natural Earth 1:10m admin-0 map units, which is public domain: no permission needed, credit given as a courtesy. The island outline is Ireland plus Northern Ireland, projected equirectangular, and the three markers use the coordinates of the houses from their Wikipedia entries:
+
+| House | Latitude | Longitude |
+| --- | --- | --- |
+| Castletown House, Celbridge | 53.3491 | -6.5304 |
+| Muckross House, Killarney | 52.0178 | -9.5017 |
+| Bantry House, Bantry | 51.6770 | -9.4650 |
+
+A 50 km scale bar is drawn from the same projection.
+
 ## Units
 
 Metric throughout: hectares for land, kilometres for distance, euro for prices. There is no square footage and no acre anywhere in the copy.
