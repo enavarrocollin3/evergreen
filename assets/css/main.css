@@ -1313,3 +1313,61 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .credits a { color: var(--stone); text-decoration: none; border-bottom: 1px solid var(--line); }
 .credits a:hover { color: var(--forest-deep); }
+
+
+/* ------------------------------------------------------------ price tiers */
+
+#listingGrid { display: block; }
+.tier + .tier { margin-top: clamp(2.75rem, 5vw, 4.5rem); }
+.tier__head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem 1rem;
+  flex-wrap: wrap;
+  margin-bottom: clamp(1.25rem, 2.5vw, 1.75rem);
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--line-soft);
+}
+.tier__label {
+  font-family: var(--font-display);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--forest);
+  background: var(--fluor);
+  border-radius: var(--radius-pill);
+  padding: 0.4rem 0.8rem;
+}
+.tier__note { margin: 0; color: var(--stone); font-size: 0.9375rem; }
+.tier[hidden] { display: none; }
+
+/* ------------------------------------------------------------ map pins */
+
+.map .pin { cursor: pointer; }
+.map .pin__hit { fill: transparent; }
+.map .pin__halo,
+.map .pin__dot {
+  transition: transform 0.25s var(--ease);
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.map .pin:hover .pin__halo,
+.map .pin:focus-visible .pin__halo,
+.map .pin.is-active .pin__halo { transform: scale(1.4); }
+.map .pin:hover .pin__dot,
+.map .pin:focus-visible .pin__dot,
+.map .pin.is-active .pin__dot { transform: scale(1.15); }
+.map .pin:focus { outline: none; }
+.map .pin:focus-visible .pin__dot { stroke: var(--fluor); stroke-width: 2.4; }
+
+.card.is-target {
+  outline: 2px solid var(--fluor);
+  outline-offset: 4px;
+  border-color: transparent;
+  box-shadow: var(--shadow);
+}
+
+/* ------------------------------------------------------------ home mark */
+
+.cta__mark { width: 54px; height: 54px; display: block; margin: 0 auto 1.5rem; }
