@@ -99,8 +99,12 @@
     var suffix = el.getAttribute("data-suffix") || "";
     var duration = 1100;
     var start = null;
+    var plain = el.getAttribute("data-plain") === "true";
+    var prefix = el.getAttribute("data-prefix") || "";
     function fmt(v) {
-      return v.toLocaleString("en-US", { minimumFractionDigits: decimals, maximumFractionDigits: decimals }) + suffix;
+      /* years and other plain figures never take a thousands separator */
+      if (plain) return prefix + Math.round(v).toString() + suffix;
+      return prefix + v.toLocaleString("en-US", { minimumFractionDigits: decimals, maximumFractionDigits: decimals }) + suffix;
     }
 
     function frame(ts) {
